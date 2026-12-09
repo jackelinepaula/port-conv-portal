@@ -34,17 +34,8 @@ function PortabilityStatus({
                         <AlertMessage type="warning">
                             {loading
                                 ? "Consultando o processamento da solicitação..."
-                                : "Sua solicitação está em processamento."}
+                                : "Sua solicitação está em processamento. Aguarde."}
                         </AlertMessage>
-
-                        <button
-                            type="button"
-                            className="btn btn-outline-primary"
-                            onClick={onCheckStatus}
-                            disabled={loading}
-                        >
-                            {loading ? "Consultando..." : "Consultar status"}
-                        </button>
                     </>
                 )}
 

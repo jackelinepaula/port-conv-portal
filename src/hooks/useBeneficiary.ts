@@ -25,10 +25,10 @@ function useBeneficiary() {
                 beneficiarioId,
             });
 
-            setAuthorizationId(authorization.autorizacaoId);
-
             const result = await findAgenda(beneficiarioId);
+
             setAgenda(result);
+            setAuthorizationId(authorization.autorizacaoId);
         } catch (err) {
             setError(
                 err instanceof Error
